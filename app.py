@@ -1,59 +1,133 @@
-"""Aadyog Collective: Streamlit wrapper for the event-design website.
 
-The whole website (HTML, CSS and JavaScript) lives in site/index.html and the
-photos in site/img/. This app reads them, embeds the photos into the page and
-shows it full-screen inside Streamlit.
-"""
 import base64
 import re
 from pathlib import Path
 
 import streamlit as st
+import streamlit.components.v1 as components
+
+# ----------------------------------
+# PAGE CONFIGURATION
+# ----------------------------------
 
 st.set_page_config(
     page_title="Aadyog Collective | Event Design & Production",
     page_icon="✨",
     layout="wide",
-    initial_sidebar_state="collapsed",
+    initial_sidebar_state="collapsed"
 )
 
-SITE_DIR = Path(__file__).parent / "site"
+BASE_DIR = Path(__file__).resolve().parent
 
+# ----------------------------------
+# FIND WEBSITE HTML
+# ----------------------------------
 
-@st.cache_data(show_spinner=False)
-def build_html() -> str:
-    """Return index.html with every photo embedded as a data URI."""
-    html = (SITE_DIR / "index.html").read_text(encoding="utf-8")
-    # The social-preview tag is useless inside Streamlit, so drop it.
-    html = re.sub(r'<meta property="og:image"[^>]*>', "", html)
+HTML_CANDIDATES = [
+    BASE_DIR / "site" / "index.html",
+    BASE_DIR / "index.html",
+]
 
-    def inline_photo(match: re.Match) -> str:
-        data = (SITE_DIR / match.group(1)).read_bytes()
-        return '"data:image/jpeg;base64,' + base64.b64encode(data).decode() + '"'
-
-    return re.sub(r'"(img/photo-\d{2}\.jpg)"', inline_photo, html)
-
-
-# Hide Streamlit's own menu, header and footer, and let the site fill the screen.
-st.markdown(
-    """
-    <style>
-      #MainMenu, header, footer,
-      [data-testid="stToolbar"], [data-testid="stDecoration"],
-      [data-testid="stStatusWidget"] { display: none !important; }
-      .stApp { background: #0B0C10; }
-      .block-container { padding: 0 !important; max-width: 100% !important; }
-      [data-testid="stVerticalBlock"] { gap: 0 !important; }
-      iframe { height: 100vh !important; width: 100% !important; border: 0; display: block; }
-    </style>
-    """,
-    unsafe_allow_html=True,
+HTML_FILE = next(
+    (p for p in HTML_CANDIDATES if p.is_file()),
+    None
 )
 
-html_page = build_html()
-if hasattr(st, "iframe"):  # current Streamlit
-    st.iframe(html_page, height=900)
-else:  # older Streamlit versions
-    import streamlit.components.v1 as components
+# ----------------------------------
+# FIND WEBSITE PHOTOS
+# ----------------------------------
 
-    components.html(html_page, height=900, scrolling=True)
+PHOTO_DIRS = [
+    BASE_DIR / "site" / "img",
+    BASE_DIR / "site",
+    BASE_DIR / "img",
+    BASE_DIR,
+]
+
+
+def find_photo(filename):
+    for folder in PHOTO_DIRS:
+        path = folder / filename
+        if path.is_file():
+            return path
+
+    return None
+
+
+def inline_photo(match):
+    filename = match.group(1)
+    photo_path = find_photo(filename)
+
+    if photo_path is None:
+        return match.group(0)
+
+    try:
+        data = photo_path.read_bytes()
+        encoded = base64.b64encode(data).decode("utf-8")
+
+        return f"data:image/jpeg;base64,{encoded}"
+
+    except OSError:
+        return match.group(0)
+
+
+# ----------------------------------
+# BUILD WEBSITE
+# ----------------------------------
+
+def build_html():
+
+    if HTML_FILE is None:
+        st.error("Website file index.html was not found.")
+
+        st.write("Expected locations:")
+
+        st.code(
+            "site/index.html\n"
+            "or\n"
+            "index.html"
+        )
+
+        st.write("Files found in repository:")
+
+        for item in BASE_DIR.iterdir():
+            st.write(item.name)
+
+        st.stop()
+
+    html = HTML_FILE.read_text(encoding="utf-8")
+
+    # Remove social preview image metadata
+    html = re.sub(
+        r'<meta property="og:image"[^>]*>',
+        '',
+        html,
+        flags=re.IGNORECASE
+    )
+
+    # Embed all photo references
+    html = re.sub(
+        r'(?:img/)?(photo-\d{2}\.jpg)',
+        inline_photo,
+        html
+    )
+
+    return html
+
+
+# ----------------------------------
+# DISPLAY WEBSITE
+# ----------------------------------
+
+try:
+    html_page = build_html()
+
+    components.html(
+        html_page,
+        height=950,
+        scrolling=True
+    )
+
+except Exception as error:
+    st.error("Aadyog Collective website could not load.")
+    st.exception(error)
