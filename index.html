@@ -1,1 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aadyog Collective | Event Design & Production</title>
+<meta name="description" content="Aadyog Collective designs and runs luxury events: engagements, Haldi, baby ceremonies, birthdays, half saree ceremonies, weddings, galas and stage production. Call +91 91103 84319."><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E✨%3C/text%3E%3C/svg%3E"><meta property="og:title" content="Aadyog Collective"><meta property="og:image" content="img/photo-16.jpg"><meta name="claude:search" content="Marketing website for Aadyog Collective, a luxury event management company with Haldi, baby ceremony and birthday décor photo showcases, half saree ceremonies, an interactive engagement stage designer, and a full-screen album for every occasion with its own link, themed animation, slideshow and a planning panel that sends an enquiry on WhatsApp. Browse services, a scrolling portfolio of past events, the planning process, client testimonials, and a multi-step form to request a custom proposal. Dark obsidian and champagne gold look, similar to a boutique wedding and gala planner site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
+<style>
+:root{--ob:#0B0C10;--al:#F8F7F4;--gd:#D4AF37;--co:#FF5A5F;--sf:'Playfair Display',Georgia,serif;--ss:'Plus Jakarta Sans',system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit;margin:0}
+body{background:var(--ob);color:var(--al);font:400 1rem/1.65 var(--ss);overflow-x:hidden}
+button,input{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gd);outline-offset:3px}
+h1,h2,h3,blockquote{font-family:var(--sf);font-weight:500;line-height:1.12}
+h2{font-size:clamp(2rem,5vw,3.6rem);max-width:18ch}
+.sec{padding:clamp(72px,12vw,150px) clamp(20px,5vw,72px)}
+.lt{background:var(--al);color:var(--ob)}.dk{background:var(--ob)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{max-width:52ch;opacity:.75;margin-top:18px}
+.btn{display:inline-block;padding:15px 30px;border-radius:99px;font-weight:600;transition:transform .25s,box-shadow .3s}
+.pri{background:var(--co);color:#fff;box-shadow:0 0 0 0 #ff5a5f00,0 8px 28px -8px #ff5a5fcc}
+.pri:hover{box-shadow:0 0 34px 2px #ff5a5f88}
+.sec2{border:1px solid #f8f7f455}.sec2:hover{border-color:var(--gd);color:var(--gd)}
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;padding:calc(16px + env(safe-area-inset-top,0px)) clamp(20px,5vw,72px) 16px;display:flex;align-items:center;justify-content:space-between;transition:background .4s,backdrop-filter .4s,padding .4s}
+nav.sc{background:#0b0c10b8;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid #d4af3733}
+.logo{font:700 1.05rem var(--sf);letter-spacing:.2em}.logo b{color:var(--gd);font-weight:700}
+.links{display:flex;gap:34px;align-items:center;font-size:.92rem}
+.links a:not(.btn):hover{color:var(--gd)}.links .btn{padding:11px 22px}
+.burger{display:none;width:44px;height:44px;position:relative;z-index:60}
+.burger i{position:absolute;left:10px;right:10px;height:2px;background:var(--al);transition:.3s}.burger i:first-child{top:16px}.burger i:last-child{top:26px}
+.burger[aria-expanded=true] i:first-child{top:21px;transform:rotate(45deg)}.burger[aria-expanded=true] i:last-child{top:21px;transform:rotate(-45deg)}
+.drawer{position:fixed;inset:0;z-index:55;background:#0b0c10f2;backdrop-filter:blur(20px);display:flex;flex-direction:column;justify-content:center;gap:22px;padding:40px;font:500 2.2rem var(--sf);transform:translateX(100%);transition:transform .5s cubic-bezier(.7,0,.2,1);visibility:hidden}
+.drawer.open{transform:none;visibility:visible}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:140px clamp(20px,5vw,72px) 90px;overflow:hidden;background:radial-gradient(120% 80% at 70% 10%,#2a1d2e,transparent 60%),radial-gradient(90% 70% at 10% 90%,#2b2410,transparent 60%),var(--ob)}
+#fx{position:absolute;inset:0;width:100%;height:100%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 40%,var(--ob));pointer-events:none}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(2.6rem,8vw,6.6rem);max-width:15ch}
+.hero p{max-width:54ch;margin:26px 0 38px;font-size:1.1rem;opacity:.82}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:56px}
+.bc{position:relative;grid-column:span 6;min-height:340px;border-radius:6px;overflow:hidden;display:flex;align-items:flex-end;padding:30px;color:var(--al);text-align:left;transition:box-shadow .4s}
+.bc:nth-child(1){grid-column:span 7;min-height:440px}.bc:nth-child(2){grid-column:span 5}.bc:nth-child(3){grid-column:span 5}.bc:nth-child(4){grid-column:span 7}
+.bc:hover{box-shadow:0 0 0 1px var(--gd),0 0 36px #d4af3759}
+.bg{position:absolute;inset:0;transition:scale .9s cubic-bezier(.2,.7,.2,1)}.bc:hover .bg{scale:1.12}
+.bc::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,#0b0c10e6);z-index:1}
+.bc div{position:relative;z-index:2}.bc h3{font-size:1.7rem;max-width:16ch}.bc div span{display:block;margin-top:10px;font-size:.92rem;opacity:.8;max-width:38ch}
+/* portfolio */
+.ph{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.arr{display:flex;gap:10px}.arr button{width:50px;height:50px;border:1px solid #f8f7f455;border-radius:50%;font-size:1.2rem}.arr button:hover{border-color:var(--gd);color:var(--gd)}
+.track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:50px clamp(20px,5vw,72px) 20px;scrollbar-width:none;cursor:grab}
+.track::-webkit-scrollbar{display:none}.track.drag{cursor:grabbing;scroll-snap-type:none}
+.pc{flex:0 0 min(82vw,430px);scroll-snap-align:center;text-align:left}
+.pi{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:6px;transition:box-shadow .4s}
+.pc:hover .pi{box-shadow:0 0 0 1px var(--gd),0 0 36px #d4af3759}
+.par{position:absolute;inset:-15% 0;scale:1.05;transition:scale .9s}.pc:hover .par{scale:1.12}
+.pc h3{font-size:1.5rem;margin:18px 0 6px}.pc p{font-size:.9rem;opacity:.7}
+.tag{position:absolute;left:14px;top:14px;z-index:2;background:#0b0c10aa;backdrop-filter:blur(8px);border:1px solid #d4af3766;padding:4px 14px;border-radius:99px;font-size:.8rem}
+/* process */
+.steps{position:relative;margin-top:70px;padding-left:clamp(48px,8vw,100px)}
+.line{position:absolute;left:14px;top:8px;bottom:8px;width:2px;background:#0b0c1622}.line i{display:block;width:100%;height:0;background:var(--gd);box-shadow:0 0 12px var(--gd)}
+.st{position:relative;padding-bottom:70px;max-width:560px;opacity:.35;transition:opacity .5s}.st.on{opacity:1}
+.st::before{content:"";position:absolute;left:calc(-1*clamp(48px,8vw,100px) + 6px);top:8px;width:18px;height:18px;border-radius:50%;background:var(--al);border:2px solid #0b0c1633;transition:.4s}
+.st.on::before{background:var(--gd);border-color:var(--gd);box-shadow:0 0 0 6px #d4af3733}
+.st em{font:italic 500 1.1rem var(--sf);color:#9a7b12}.st h3{font-size:1.9rem;margin:4px 0 10px}.st p{opacity:.75}
+/* testimonials */
+.ts{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:50px}.ts::-webkit-scrollbar{display:none}
+.t{flex:0 0 100%;scroll-snap-align:start;padding-right:8px}
+.t blockquote{font-size:clamp(1.4rem,3.2vw,2.5rem);max-width:30ch}
+.stars{color:var(--gd);letter-spacing:4px;margin-bottom:20px}.who{margin-top:26px;font-size:.92rem;opacity:.7}
+/* quote */
+.qf{max-width:760px;margin:50px 0 0;border:1px solid #0b0c1622;background:#fff;padding:clamp(24px,5vw,50px);border-radius:8px;box-shadow:0 30px 70px -40px #0b0c1066}
+.prog{height:3px;background:#0b0c1618;margin-bottom:34px}.prog i{display:block;height:100%;width:25%;background:var(--gd);transition:width .5s}
+fieldset{border:0;padding:0;min-width:0}legend{font:500 1.7rem var(--sf);margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}.chips button{padding:12px 20px;border:1px solid #0b0c1633;border-radius:99px;transition:.2s}
+.chips button:hover{border-color:var(--gd)}.chips button[aria-pressed=true]{background:var(--ob);color:var(--gd);border-color:var(--ob)}
+.f{width:100%;padding:14px 16px;border:1px solid #0b0c1633;border-radius:6px;background:var(--al);margin-top:14px}
+input[type=range]{width:100%;accent-color:var(--gd);margin-top:10px}.big{font:500 2.6rem var(--sf)}
+.er{color:#c4262c;min-height:1.6em;margin-top:14px;font-size:.92rem}
+.nv{display:flex;justify-content:space-between;gap:12px;margin-top:10px}.nv .btn{border:0}.bk{border:1px solid #0b0c1633!important;color:var(--ob)}
+[hidden]{display:none!important}
+/* footer */
+footer{padding:90px clamp(20px,5vw,72px) 30px;border-top:1px solid #d4af3733}
+.big-t{font:700 clamp(2.4rem,10.6vw,10.5rem)/.95 var(--sf);color:var(--al);letter-spacing:-.01em;margin:0 0 60px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px;font-size:.95rem}.fg a{display:block;opacity:.75;padding:3px 0}.fg a:hover{opacity:1;color:var(--gd)}.fg b{display:block;margin-bottom:8px;color:var(--gd);font-weight:600}
+.copy{margin-top:60px;padding-top:22px;border-top:1px solid #f8f7f422;font-size:.82rem;opacity:.55;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+/* modal */
+.md{position:fixed;inset:0;z-index:80;background:#0b0c10d9;backdrop-filter:blur(10px);display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:.4s}.md.open{opacity:1;visibility:visible}
+.mb{background:#14151b;border:1px solid #d4af3744;border-radius:8px;width:min(920px,100%);max-height:90svh;overflow:auto;padding:clamp(20px,4vw,40px);transform:translateY(30px);transition:.5s}.md.open .mb{transform:none}
+.gal{display:grid;grid-template-columns:2fr 1fr;gap:10px;margin:20px 0}.gal div{border-radius:6px;min-height:130px}.gal div:first-child{grid-row:span 2;min-height:280px}
+.mb h3{font-size:2rem}.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.meta span{border:1px solid #d4af3766;border-radius:99px;padding:3px 14px;font-size:.82rem}
+.x{float:right;width:44px;height:44px;border:1px solid #f8f7f455;border-radius:50%}
+/* cursor, reveal, skeleton */
+.cur{position:fixed;left:0;top:0;z-index:99;width:14px;height:14px;margin:-7px;border-radius:50%;border:1px solid var(--gd);pointer-events:none;display:grid;place-items:center;font-size:.7rem;font-weight:600;color:var(--ob);transition:width .3s,height .3s,margin .3s,background .3s;opacity:0}
+.cur.v{width:92px;height:92px;margin:-46px;background:var(--gd)}.cur span{opacity:0;transition:.2s}.cur.v span{opacity:1}
+.js [data-r]{opacity:0;translate:0 26px;transition:opacity .9s cubic-bezier(.2,.7,.2,1),translate .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}.js [data-r].in{opacity:1;translate:0 0}
+.sk::after{content:"";position:absolute;inset:0;z-index:6;background:linear-gradient(100deg,#15161c 30%,#272a34 50%,#15161c 70%) 0 0/200% 100%;animation:sh 1.2s infinite}
+@keyframes sh{to{background-position:-200% 0}}
+.pre{position:fixed;inset:0;z-index:200;background:var(--ob);display:grid;place-items:center;transition:opacity .9s,visibility .9s;animation:pg .8s 2.6s forwards}@keyframes pg{to{opacity:0;visibility:hidden}}.pre.gone{opacity:0;visibility:hidden}
+.pre span{position:relative;font:700 clamp(1.1rem,3vw,1.8rem) var(--sf);letter-spacing:.3em;padding-bottom:18px}.pre b{color:var(--gd)}.pre span::after{content:"";position:absolute;left:0;bottom:0;height:1px;background:var(--gd);animation:ln 1.3s forwards}@keyframes ln{from{width:0}to{width:100%}}
+.mq{overflow:hidden;border-block:1px solid #d4af3744;padding:20px 0;white-space:nowrap;background:var(--ob)}.mq div{display:inline-block;animation:mq 40s linear infinite;font:italic 500 clamp(1.3rem,3vw,2rem) var(--sf);color:var(--gd)}@keyframes mq{to{transform:translateX(-50%)}}
+.arch,.hv{position:relative;aspect-ratio:3/4;width:min(100%,420px);justify-self:center;border-radius:999px 999px 8px 8px;overflow:hidden;border:1px solid var(--gd);box-shadow:0 0 0 10px var(--ob),0 0 0 11px #d4af3766,0 40px 90px -30px #000}
+.arch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;scale:1.08;transition:opacity 1.6s}.arch img.on{opacity:1;animation:kb 9s linear forwards}@keyframes kb{to{scale:1.2}}
+.arch figcaption{position:absolute;inset:auto 0 0;z-index:2;padding:70px 20px 24px;background:linear-gradient(transparent,#0b0c10e0);font:italic 500 1.3rem var(--sf);text-align:center}
+.hero h1{font-size:clamp(2.4rem,5.8vw,5.4rem)}.hero .wrap{display:grid;gap:50px}
+.hd{background:radial-gradient(70% 60% at 85% 10%,#d4af3730,transparent 60%),radial-gradient(60% 50% at 0% 100%,#ff5a5f22,transparent 60%),var(--ob)}
+.hg{display:grid;gap:70px;align-items:center}.hv{cursor:pointer;transition:box-shadow .5s}.hv:hover{box-shadow:0 0 0 10px var(--ob),0 0 0 11px var(--gd),0 0 60px #d4af3766}
+.fl{list-style:none;padding:0;margin:30px 0}.fl li{display:grid;gap:4px 14px;grid-template-columns:1fr;padding:16px 0;border-bottom:1px solid #d4af3744;font-size:.95rem}.fl b{font:500 1.2rem var(--sf);color:var(--gd)}.fl span{opacity:.8}
+.hs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:90px}.ht2{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:6px;cursor:pointer;transition:box-shadow .4s}.ht2:hover{box-shadow:0 0 0 1px var(--gd),0 0 36px #d4af3759}.ht2:hover .par{scale:1.12}
+.big-t{background:linear-gradient(180deg,#F8F7F4 30%,#D4AF37);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.bc:nth-child(1){grid-column:span 7;min-height:420px}.bc:nth-child(2){grid-column:span 5;min-height:420px}.bc:nth-child(n+3){grid-column:span 4;min-height:330px}
+.links{gap:26px}.bc:nth-child(3){grid-column:span 5;min-height:420px}.bc:nth-child(4){grid-column:span 7;min-height:380px}.bc:nth-child(n+5){grid-column:span 6;min-height:330px}
+.lt .fl b{color:#8a6d0b}.lt .fl li{border-color:#d4af3788}.lt .hv{box-shadow:0 0 0 10px var(--al),0 0 0 11px #d4af37aa,0 40px 90px -40px #0b0c1088}.lt .hv:hover{box-shadow:0 0 0 10px var(--al),0 0 0 11px var(--gd),0 0 60px #d4af3777}
+.lt .sec2{border-color:#0b0c1a55}.lt .sec2:hover{color:#8a6d0b;border-color:#8a6d0b}
+@media(min-width:861px){.hg.rv{grid-template-columns:1.1fr .9fr}.hg.rv>.hv{order:2}}
+@media(max-width:1280px){.links{gap:18px;font-size:.86rem}}
+@media(max-width:1200px){.links{display:none}.burger{display:block}}
+.bc:nth-child(7),.bc:nth-child(8){grid-column:span 6;min-height:330px}
+.vw{position:absolute;top:16px;right:16px;z-index:3;font:normal 600 .78rem var(--ss);padding:6px 14px;border-radius:99px;background:#0b0c10b0;border:1px solid #d4af3799;backdrop-filter:blur(6px)}
+.al{position:fixed;inset:0;z-index:90;color:var(--al);background:radial-gradient(80% 60% at 85% 0%,var(--a1,#d4af3747),transparent 60%),radial-gradient(60% 50% at 0% 100%,var(--a2,#d4af372e),transparent 60%),var(--bgc,#0b0c10);clip-path:circle(0 at var(--cx,50%) var(--cy,50%));visibility:hidden;pointer-events:none;transition:clip-path .95s cubic-bezier(.7,0,.2,1),visibility 0s .95s}
+.al.open{clip-path:circle(150% at var(--cx,50%) var(--cy,50%));visibility:visible;pointer-events:auto;transition:clip-path .95s cubic-bezier(.7,0,.2,1),visibility 0s}
+#alf{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.alh{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:calc(12px + env(safe-area-inset-top,0px)) clamp(16px,4vw,56px) 12px;background:linear-gradient(#000a,transparent)}
+.alh .hr{display:flex;align-items:center;gap:10px}.alh button{width:44px;height:44px;border:1px solid #fff4;border-radius:50%;background:#0b0c1066}.alh button:hover{border-color:var(--ac);color:var(--ac)}#alct{font-size:.9rem;opacity:.8;margin-right:6px}
+.ali{position:absolute;inset:0;overflow:auto;z-index:1;padding:calc(84px + env(safe-area-inset-top,0px)) clamp(16px,4vw,56px) 50px}
+.alt,.alm,.mo{max-width:1500px;margin:0 auto}.tg{font:italic 500 1.25rem var(--sf);color:var(--ac)}
+#aln{max-width:none;font-size:clamp(2.8rem,8vw,7rem);line-height:1;margin:6px 0 30px}
+.ch{display:inline-block;opacity:0;transform:translateY(60%) rotate(8deg);animation:chin .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.05s + .55s)}@keyframes chin{to{opacity:1;transform:none}}
+.alm{display:grid;gap:26px}.v3{perspective:1200px;min-width:0}
+.stg3{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:1px solid var(--ac);box-shadow:0 40px 100px -30px #000,0 0 80px -24px var(--ac);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .3s}
+.s2{position:absolute;inset:0;opacity:0;transform:scale(1.12);filter:blur(12px) brightness(.6);transition:opacity 1s,transform 1.2s cubic-bezier(.2,.7,.2,1),filter 1s}.s2.on{opacity:1;transform:none;filter:none}
+.s2 i{position:absolute;inset:0;background-size:cover;background-position:center}.s2.on i{animation:kb2 12s ease-out forwards}@keyframes kb2{from{scale:1}to{scale:1.1}}
+.gl{position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(480px circle at var(--gx,50%) var(--gy,50%),#ffffff26,transparent 60%)}
+.pg{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--ac);z-index:4}.pg.run{animation:pgr 5s linear forwards}@keyframes pgr{to{width:100%}}
+.nx{position:absolute;top:50%;z-index:5;width:52px;height:52px;margin-top:-26px;border-radius:50%;background:#0b0c10aa;backdrop-filter:blur(8px);border:1px solid #fff4;font-size:1.3rem}.nx:hover{border-color:var(--ac);color:var(--ac)}.nx.p{left:14px}.nx.n{right:14px}
+.fs{display:flex;gap:10px;margin-top:16px;overflow-x:auto;scrollbar-width:none;padding:4px 0}.fs::-webkit-scrollbar{display:none}
+.th{flex:0 0 clamp(90px,14vw,150px);aspect-ratio:16/10;border-radius:6px;border:2px solid transparent;background-size:cover;background-position:center;opacity:.55;transition:.3s}.th.on,.th:hover{opacity:1;border-color:var(--ac);transform:translateY(-3px)}
+.alp{background:#ffffff0d;backdrop-filter:blur(14px);border:1px solid #ffffff22;border-radius:10px;padding:26px;min-width:0}
+.alp h3{font-size:1.7rem}.alp p{opacity:.8;margin:8px 0 6px}.fi{animation:fa .7s}@keyframes fa{from{opacity:0;transform:translateY(14px)}}
+.ni{font:600 .95rem var(--ss);margin:22px 0 10px;color:var(--ac)}
+.alp .chips button{border-color:#ffffff44;padding:9px 14px;font-size:.86rem}.alp .chips button:hover{border-color:var(--ac)}.alp .chips button[aria-pressed=true]{background:var(--ac);color:#0b0c10;border-color:var(--ac)}
+.alp .f{background:#ffffff12;border-color:#ffffff33;color:var(--al);margin-top:10px}.alp .row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.alp .btn{display:block;width:100%;text-align:center;margin-top:12px}.alp .sec2{background:none}
+.mo{margin-top:46px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}.mo div{display:flex;gap:10px;flex-wrap:wrap}.chp{padding:10px 18px;border:1px solid #fff4;border-radius:99px}.chp:hover{border-color:var(--ac);color:var(--ac)}
+@media(min-width:1000px){.alm{grid-template-columns:minmax(0,1.9fr) minmax(320px,1fr);align-items:start}}
+@media(prefers-reduced-motion:reduce){.ch{opacity:1!important;transform:none!important}}
+.drawer{font-size:1.7rem;gap:12px;overflow-y:auto;justify-content:flex-start;padding-top:100px}
+.bc:nth-child(5){grid-column:span 7;min-height:380px}.bc:nth-child(6){grid-column:span 5;min-height:380px}.bc:nth-child(7){grid-column:span 12;min-height:300px}
+.es{position:relative;overflow:hidden;background:#0a0a10;border-top:1px solid #d4af3733}
+.eg{position:absolute;width:70vw;height:70vw;max-width:900px;max-height:900px;right:-15%;top:-10%;border-radius:50%;background:#d4af37;opacity:.25;filter:blur(120px);transition:background-color 1.2s;pointer-events:none}
+.es .wrap{position:relative}.ex{display:grid;gap:30px;margin-top:50px}
+.lk{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;padding-bottom:6px}.lk::-webkit-scrollbar{display:none}
+.lb{flex:0 0 auto;scroll-snap-align:start;text-align:left;min-width:190px;padding:14px 18px;border:1px solid #f8f7f433;border-radius:8px;transition:.3s}
+.lb:hover{border-color:var(--gd)}.lb[aria-selected=true]{border-color:var(--gd);background:#d4af3718;box-shadow:0 0 28px #d4af3735}
+.lb b{display:block;font:500 1.15rem var(--sf)}.lb i{display:flex;gap:6px;margin-top:9px}.lb i span{width:14px;height:14px;border-radius:50%;border:1px solid #fff5}
+.stg{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:1px solid #d4af3766;box-shadow:0 30px 80px -30px #000;--br:1}
+.sl{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;filter:brightness(var(--br)) contrast(calc(1.4 - var(--br)*.4))}.sl.on{opacity:1}
+.cl,.cr{position:absolute;top:0;bottom:0;width:51%;z-index:5;transform:scaleX(0);pointer-events:none;background:linear-gradient(90deg,#2a0f14,#5a1a22 55%,#2a0f14);box-shadow:inset 0 0 0 1px #d4af3799}
+.cl{left:0;transform-origin:left}.cr{right:0;transform-origin:right}.stg.sw .cl,.stg.sw .cr{animation:cur 1s ease-in-out}
+@keyframes cur{0%{transform:scaleX(0)}40%,55%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+.hots{position:absolute;inset:0;z-index:4}
+.hot{position:absolute;width:26px;height:26px;margin:-13px;border-radius:50%;background:var(--gd);border:2px solid #fff;animation:pl 2s infinite}
+@keyframes pl{0%{box-shadow:0 0 0 0 #d4af37aa}70%,100%{box-shadow:0 0 0 14px #d4af3700}}
+.hot span{position:absolute;left:50%;bottom:34px;transform:translateX(-50%) scale(.92);white-space:nowrap;background:#0b0c10ee;border:1px solid #d4af3799;padding:5px 12px;border-radius:99px;font-size:.8rem;opacity:0;pointer-events:none;transition:.25s}
+.hot:hover span,.hot:focus-visible span,.hot.o span{opacity:1;transform:translateX(-50%)}
+.ctl{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:20px}.ctl label{font-size:.9rem;opacity:.8}.ctl input{flex:1 1 140px;accent-color:var(--gd)}
+.inf{margin-top:22px;max-width:62ch}.inf h3{font-size:1.8rem;margin-bottom:6px}.inf p{opacity:.8}
+@media(min-width:1000px){.ex{grid-template-columns:250px 1fr;align-items:start}.lk{flex-direction:column;overflow:visible}.lb{min-width:0}}
+@media(min-width:861px){.hero .wrap{grid-template-columns:1.15fr .85fr;align-items:end}.arch{justify-self:end}.hg{grid-template-columns:.9fr 1.1fr}.fl li{grid-template-columns:150px 1fr}.hs{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:860px){.links{display:none}.burger{display:block}.bc,.bc:nth-child(n){grid-column:span 12;min-height:300px}.gal{grid-template-columns:1fr}.gal div:first-child{grid-row:auto;min-height:200px}.arr{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}.js [data-r]{opacity:1;translate:none}}
+</style>
+</head>
+<body>
+<div class="cur" aria-hidden="true"><span>View Event</span></div>
+<div class="pre" id="pre"><span>AADYOG <b>COLLECTIVE</b></span></div>
+<nav id="nv">
+<a href="#top" class="logo">AADYOG <b>COLLECTIVE</b></a>
+<div class="links"><a href="#experiences">Experiences</a><a href="#engagement">Engagement</a><a href="#haldi">Haldi</a><a href="#baby">Baby</a><a href="#birthday">Birthdays</a><a href="#halfsaree">Half Saree</a><a href="#portfolio">Portfolio</a><a href="#process">Process</a><a href="#about">About</a><a href="#quote" class="btn pri mag">Plan Your Event</a></div>
+<button class="burger" id="bg" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+</nav>
+<div class="drawer" id="dr"><a href="#experiences">Experiences</a><a href="#engagement">Engagement</a><a href="#haldi">Haldi</a><a href="#baby">Baby</a><a href="#birthday">Birthdays</a><a href="#halfsaree">Half Saree</a><a href="#portfolio">Portfolio</a><a href="#process">Process</a><a href="#about">About</a><a href="#quote" style="color:var(--co)">Plan Your Event</a></div>
+
+<header class="hero" id="top">
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="wrap"><div>
+<h1 data-r>Crafting Unforgettable Moments. Engineered to Perfection.</h1>
+<p data-r>From milestone celebrations and bespoke birthdays to grand corporate galas, we bring visionary design and flawless execution together.</p>
+<div class="cta" data-r><a href="#quote" class="btn pri mag">Start Planning</a><a href="#portfolio" class="btn sec2 mag">Explore Our Work</a></div></div>
+<figure class="arch" id="ar" data-r><figcaption>Haldi, set in gold</figcaption></figure>
+</div>
+</header>
+<div class="mq" aria-hidden="true"><div id="mq">Weddings ✦ Haldi ceremonies ✦ Milestone birthdays ✦ Corporate galas ✦ Stage design ✦ </div></div>
+
+<section class="sec lt" id="experiences"><div class="wrap">
+<h2 data-r>Eight ways we bring a celebration to life</h2>
+<p class="lead" data-r>Pick the kind of event you have in mind and we’ll start the conversation there.</p>
+<div class="bento">
+<button class="bc sk" data-type="Wedding" data-r><span class="bg" style="background:radial-gradient(circle at 30% 20%,#f3deb0aa,transparent 50%),radial-gradient(circle at 80% 90%,#d4af3799,transparent 45%),#2a1f12"></span><div><h3>Grand Weddings &amp; Cultural Celebrations</h3><span>Multi-day ceremonies, handled with respect for every tradition.</span></div></button>
+<button class="bc sk" data-type="Engagement" data-al="engagement" data-r><span class="bg" data-im="19"></span><div><h3>Engagements &amp; Ring Ceremonies</h3><span>Stages that photograph beautifully, from jasmine and neon to rose arches.</span></div></button>
+<button class="bc sk" data-type="Haldi" data-al="haldi" data-r><span class="bg" data-im="3"></span><div><h3>Haldi &amp; Pre-wedding Rituals</h3><span>Marigold, banana-leaf and sunflower worlds built around the uruli.</span></div></button>
+<button class="bc sk" data-type="Baby ceremony" data-al="baby" data-r><span class="bg" data-im="7"></span><div><h3>Baby Naming &amp; Cradle Ceremonies</h3><span>Silver cradles, jasmine curtains and soft light for the first celebration.</span></div></button>
+<button class="bc sk" data-type="Birthday" data-al="birthday" data-r><span class="bg" data-im="11"></span><div><h3>Milestone Birthdays &amp; Private Soirées</h3><span>Candlelit dinners and surprise parties built around one person’s story.</span></div></button>
+<button class="bc sk" data-type="Half saree" data-al="halfsaree" data-r><span class="bg" data-im="24"></span><div><h3>Half Saree Ceremonies</h3><span>Thrones, banana-leaf walls and a pooja corner, set for a grand coming-of-age celebration.</span></div></button>
+<button class="bc sk" data-type="Corporate" data-r><span class="bg" style="background:radial-gradient(circle at 80% 20%,#4f7cff77,transparent 45%),radial-gradient(circle at 10% 90%,#d4af3755,transparent 40%),#0e1420"></span><div><h3>Corporate Galas &amp; Brand Launches</h3><span>Events that make clients and teams remember your brand.</span></div></button>
+<button class="bc sk" data-type="Stage production" data-r><span class="bg" style="background:conic-gradient(from 200deg at 50% 0%,transparent,#d4af3766 8%,transparent 16%,#ff5a5f66 26%,transparent 36%),#0d0b14"></span><div><h3>Custom Stage Design &amp; Production</h3><span>Sets, lighting and sound built to your concept, from sketch to showtime.</span></div></button>
+</div></div></section>
+
+<section class="sec es" id="engagement"><div class="eg" id="eg"></div><div class="wrap">
+<h2 data-r>Engagements, staged like a premiere</h2>
+<p class="lead" data-r>Pick a look, dim the lights and tap the glowing dots to see what goes into each stage.</p>
+<div class="ex"><div class="lk" id="lk" role="tablist" aria-label="Engagement looks"></div>
+<div><div class="stg" id="stg"><div id="sls"></div><div class="cl"></div><div class="cr"></div><div class="hots" id="hots"></div></div>
+<div class="ctl"><label for="dm">Dim the lights</label><input type="range" id="dm" min="35" max="100" value="100"><button class="btn pri mag" id="eq">Plan Your Engagement</button><button class="btn sec2 mag" data-al="engagement">Open the album</button></div>
+<div class="inf" id="inf" aria-live="polite"></div></div></div></div></section>
+<section class="sec hd" id="haldi"><div class="wrap hg">
+<div class="hv" data-view="1" data-i="0" tabindex="0" role="button" aria-label="View Golden Script Haldi" data-r><div class="par" data-im="2"></div></div>
+<div><h2 data-r>Haldi, set in gold</h2><p class="lead" data-r>The morning before the wedding deserves a world of its own. We design the backdrop, the uruli, the petals and the light, so your family can simply be there, laughing and covered in turmeric.</p>
+<ul class="fl" data-r><li><b>Backdrops</b><span>Marigold curtains, banana-leaf walls, sunflower arches and floral rings.</span></li><li><b>The uruli</b><span>Brass and gold ceremonial bowls, dressed with petals and a ritual platform.</span></li><li><b>Garlands &amp; florals</b><span>Marigold, jasmine and rose strands, hand-strung for each setup.</span></li><li><b>Shade &amp; props</b><span>Canopies, cushions, brass pots and baskets of turmeric petals.</span></li></ul>
+<div class="cta" data-r><button class="btn pri mag" id="hq">Plan Your Haldi</button><button class="btn sec2 mag" data-al="haldi">Open the album</button></div></div></div>
+<div class="wrap hs" id="hs"></div></section>
+<section class="sec lt" id="baby"><div class="wrap hg rv">
+<div class="hv" data-view="1" data-i="5" tabindex="0" role="button" aria-label="View Naming Ceremony in Jasmine" data-r><div class="par" data-im="7"></div></div>
+<div><h2 data-r>Baby ceremonies, softly lit</h2><p class="lead" data-r>Naming and cradle ceremonies are small in guest count and big in feeling. We design the cradle, the flowers and the light, so the family can focus on the baby.</p>
+<ul class="fl" data-r><li><b>The cradle</b><span>Silver, carved-wood and gold-finish cradles and swings, dressed in fresh garlands.</span></li><li><b>Backdrops</b><span>Jasmine curtains, banana-leaf walls, peacock-feather panels and floral canopies.</span></li><li><b>Signage &amp; light</b><span>Neon name signs inside floral rings, warm uplighting and brass lamps.</span></li><li><b>Little details</b><span>Outfit display racks, deity frames, floral tables and soft seating for elders.</span></li></ul>
+<div class="cta" data-r><button class="btn pri mag" id="bq">Plan a Baby Ceremony</button><button class="btn sec2 mag" data-al="baby">Open the album</button></div></div></div>
+<div class="wrap hs" id="bs"></div></section>
+<section class="sec hd" id="birthday"><div class="wrap hg">
+<div class="hv" data-view="1" data-i="10" tabindex="0" role="button" aria-label="View Rose Heart Rooftop" data-r><div class="par" data-im="13"></div></div>
+<div><h2 data-r>Birthdays, lit up</h2><p class="lead" data-r>A birthday should feel like the person it is for. We design around their colours, their people and the time of day, then handle the lights, the balloons and the cake table so you can enjoy it.</p>
+<ul class="fl" data-r><li><b>Backdrops</b><span>Fairy-light drapes, balloon arches, floral corners and rose-covered hearts.</span></li><li><b>Signage</b><span>Neon “Happy Birthday” signs, marquee letters and script banners in your colours.</span></li><li><b>Settings</b><span>Rooftops, gardens and halls, lit for the evening with lanterns and candles.</span></li><li><b>Details</b><span>Photo-string walls, cake tables, gold plinths, flowers and red-carpet entrances.</span></li></ul>
+<div class="cta" data-r><button class="btn pri mag" id="dq">Plan a Birthday</button><button class="btn sec2 mag" data-al="birthday">Open the album</button></div></div></div>
+<div class="wrap hs" id="ds"></div></section>
+<section class="sec lt" id="halfsaree"><div class="wrap hg">
+<div class="hv" data-view="1" data-al="halfsaree" data-ix="4" tabindex="0" role="button" aria-label="Open the Half Saree album" data-r><div class="par" data-im="24"></div></div>
+<div><h2 data-r>Half saree, in full bloom</h2><p class="lead" data-r>A half saree ceremony marks a girl’s coming of age, and the family wants it rich, traditional and beautifully photographed. We build the stage, the pooja corner and the offerings display so the day feels grand and unhurried.</p>
+<ul class="fl" data-r><li><b>Stage &amp; throne</b><span>Carved wooden and gold thrones, framed by floral arches and rings.</span></li><li><b>Backdrops</b><span>Banana-leaf walls, boxwood greens, garland curtains and custom illustrated art.</span></li><li><b>Pooja corner</b><span>Brass lamps, pots and plates of fruit, sweets and flowers.</span></li><li><b>Flowers &amp; light</b><span>Marigold, gerbera, rose and jasmine in rich colour, with warm spotlights.</span></li></ul>
+<div class="cta" data-r><button class="btn pri mag" id="hsq">Plan a Half Saree</button><button class="btn sec2 mag" data-al="halfsaree">Open the album</button></div></div></div>
+<div class="wrap hs" id="hss"></div></section>
+<section class="sec dk" id="portfolio" style="padding-left:0;padding-right:0"><div class="wrap" style="padding:0 clamp(20px,5vw,72px)">
+<div class="ph"><div><h2 data-r>Recent events, up close</h2><p class="lead" data-r>Drag, swipe or use the arrows. Tap any event for the full story.</p></div><div class="arr"><button id="pl" aria-label="Previous event">&larr;</button><button id="pr" aria-label="Next event">&rarr;</button></div></div></div>
+<div class="track" id="tk"></div></section>
+
+<section class="sec lt" id="process"><div class="wrap">
+<h2 data-r>How an Aadyog event comes together</h2>
+<div class="steps" id="stp"><div class="line"><i id="ln"></i></div>
+<div class="st"><em>01</em><h3>Vision &amp; Concept</h3><p>We start with a conversation, not a template. Your story, guest list and mood become a written creative brief.</p></div>
+<div class="st"><em>02</em><h3>Curated Design &amp; 3D Mockups</h3><p>Walk through your venue in 3D before anything is built. We adjust until it feels right.</p></div>
+<div class="st"><em>03</em><h3>Vendor &amp; Venue Mastery</h3><p>Caterers, florists, lighting and sound crews are briefed, contracted and scheduled by us.</p></div>
+<div class="st"><em>04</em><h3>Flawless Execution</h3><p>A dedicated on-site team runs a minute-by-minute plan, so you stay with your guests.</p></div>
+</div></div></section>
+
+<section class="sec dk" id="about"><div class="wrap">
+<h2 data-r>Clients tell it better than we do</h2>
+<div class="ts" id="ts">
+<div class="t"><div class="stars">★★★★★</div><blockquote>“Two hundred guests, three ceremonies, and I never once had to ask where anything was. I just got to be at my own wedding.”</blockquote><div class="who">Sample testimonial: Wedding, 220 guests</div></div>
+<div class="t"><div class="stars">★★★★★</div><blockquote>“Our product launch looked like a film set and ran like a Swiss watch. The 3D mockup meant no surprises on the night.”</blockquote><div class="who">Sample testimonial: Brand launch, 400 guests</div></div>
+<div class="t"><div class="stars">★★★★★</div><blockquote>“They turned my parents’ fiftieth anniversary into something the whole family still talks about.”</blockquote><div class="who">Sample testimonial: Milestone anniversary, 80 guests</div></div>
+</div>
+<div class="arr" style="margin-top:34px"><button id="tl" aria-label="Previous testimonial">&larr;</button><button id="tr" aria-label="Next testimonial">&rarr;</button></div>
+</div></section>
+
+<section class="sec lt" id="quote"><div class="wrap">
+<h2 data-r>Tell us about your event</h2><p class="lead" data-r>Four quick questions. We reply with a custom proposal within two working days.</p>
+<div class="qf" id="qf">
+<div class="prog"><i id="pb"></i></div>
+<fieldset data-s><legend>What are we celebrating?</legend><div class="chips" data-k="type"><button type="button" data-v="Birthday" aria-pressed="false">Birthday or private soirée</button><button type="button" data-v="Wedding" aria-pressed="false">Wedding or cultural celebration</button><button type="button" data-v="Engagement" aria-pressed="false">Engagement or ring ceremony</button><button type="button" data-v="Half saree" aria-pressed="false">Half saree ceremony</button><button type="button" data-v="Haldi" aria-pressed="false">Haldi ceremony</button><button type="button" data-v="Baby ceremony" aria-pressed="false">Baby naming or cradle ceremony</button><button type="button" data-v="Corporate" aria-pressed="false">Corporate gala or launch</button><button type="button" data-v="Stage production" aria-pressed="false">Stage production</button></div></fieldset>
+<fieldset data-s><legend>How many guests?</legend><div class="big"><output id="go">150</output> guests</div><input type="range" id="gc" min="20" max="1000" step="10" value="150" aria-label="Estimated guest count"></fieldset>
+<fieldset data-s><legend>When is it?</legend><input class="f" type="date" id="dt" aria-label="Target date"><p style="margin-top:10px;opacity:.6;font-size:.9rem">A rough date is fine.</p></fieldset>
+<fieldset data-s><legend>Budget tier and contact</legend><div class="chips" data-k="budget"><button type="button" data-v="Refined" aria-pressed="false">Refined</button><button type="button" data-v="Signature" aria-pressed="false">Signature</button><button type="button" data-v="Grand" aria-pressed="false">Grand</button><button type="button" data-v="Not sure yet" aria-pressed="false">Not sure yet</button></div><input class="f" id="nm" placeholder="Your name" autocomplete="name"><input class="f" id="em" type="email" placeholder="Email address" autocomplete="email"></fieldset>
+<div class="er" id="er" role="alert"></div>
+<div class="nv"><button type="button" class="btn bk" id="bk">Back</button><button type="button" class="btn pri mag" id="nx" style="margin-left:auto">Next</button><button type="button" class="btn pri mag" id="sb" style="margin-left:auto">Request Custom Proposal</button></div>
+</div></div></section>
+
+<footer>
+<div class="big-t" aria-hidden="true">AADYOG<br>COLLECTIVE</div>
+<div class="fg">
+<div><b>Explore</b><a href="#experiences">Experiences</a><a href="#engagement">Engagement</a><a href="#haldi">Haldi</a><a href="#baby">Baby</a><a href="#birthday">Birthdays</a><a href="#halfsaree">Half Saree</a><a href="#portfolio">Portfolio</a><a href="#process">Process</a><a href="#quote">Request a proposal</a></div>
+<div><b>Contact</b><a href="mailto:aadyogcollective@gmail.com">aadyogcollective@gmail.com</a><a href="tel:+919110384319">+91 91103 84319</a><a href="tel:+918500125784">+91 85001 25784</a><a href="https://wa.me/919110384319" target="_blank" rel="noopener">WhatsApp</a></div>
+<div><b>Follow</b><a href="https://www.instagram.com/aadyogcollective" target="_blank" rel="noopener">Instagram</a></div>
+</div>
+<div class="copy"><span>© 2026 Aadyog Collective. All rights reserved.</span><span>Designed for celebrations that run on time.</span></div>
+</footer>
+
+<div class="al" id="al" role="dialog" aria-modal="true" aria-labelledby="aln"><canvas id="alf" aria-hidden="true"></canvas>
+<div class="alh"><span class="logo">AADYOG <b>COLLECTIVE</b></span><div class="hr"><span id="alct"></span><button id="alpl" aria-label="Play slideshow">▶</button><button id="alx" aria-label="Close album">✕</button></div></div>
+<div class="ali" id="ali"><div class="alt"><div class="tg" id="altg"></div><h2 id="aln"></h2></div>
+<div class="alm"><div class="v3"><div class="stg3" id="s3"><div id="s2s"></div><div class="gl"></div><button class="nx p" id="alb" aria-label="Previous photo">&larr;</button><button class="nx n" id="alnx" aria-label="Next photo">&rarr;</button><div class="pg" id="pg"></div></div><div class="fs" id="fs"></div></div>
+<div class="alp"><div id="ali2" aria-live="polite"></div><div class="ni">What do you need?</div><div class="chips" id="nds"></div><div class="row"><input class="f" id="ag" type="number" min="10" placeholder="Guests" inputmode="numeric" aria-label="Guests"><input class="f" id="ad" type="date" aria-label="Event date"></div><input class="f" id="an" placeholder="Your name" autocomplete="name"><a class="btn pri mag" id="alw" target="_blank" rel="noopener">Send on WhatsApp</a><button class="btn sec2" id="alf2" type="button">Use the full form instead</button></div></div>
+<div class="mo"><b>More albums</b><div id="mo"></div></div></div></div>
+<div class="md" id="md" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mb"><button class="x" id="mx" aria-label="Close">✕</button><h3 id="mt"></h3><div class="meta" id="mm"></div><div class="gal" id="mg"></div><p id="mp" style="opacity:.8;max-width:62ch"></p><a href="#quote" class="btn pri mag" id="mc" style="margin-top:22px">Plan something like this</a></div></div>
+
+<script>
+document.documentElement.classList.add('js');
+const IM=["img/photo-01.jpg", "img/photo-02.jpg", "img/photo-03.jpg", "img/photo-04.jpg", "img/photo-05.jpg", "img/photo-06.jpg", "img/photo-07.jpg", "img/photo-08.jpg", "img/photo-09.jpg", "img/photo-10.jpg", "img/photo-11.jpg", "img/photo-12.jpg", "img/photo-13.jpg", "img/photo-14.jpg", "img/photo-15.jpg", "img/photo-16.jpg", "img/photo-17.jpg", "img/photo-18.jpg", "img/photo-19.jpg", "img/photo-20.jpg", "img/photo-21.jpg", "img/photo-22.jpg", "img/photo-23.jpg", "img/photo-24.jpg", "img/photo-25.jpg"];
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(pointer:fine)').matches;
+let lenis;{const f=document.createElement('link');f.rel='stylesheet';f.href='https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap';document.head.appendChild(f)}
+if(!rm){const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js';s.onload=()=>{try{lenis=new Lenis({lerp:.09});(function r(t){lenis.raf(t);requestAnimationFrame(r)})(0)}catch(e){lenis=null}};document.head.appendChild(s)}
+const go=(h)=>{const t=$(h);if(!t)return;lenis?lenis.scrollTo(t,{offset:-60}):t.scrollIntoView({behavior:rm?'auto':'smooth'})};
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();drawer(false);closeM();go(a.getAttribute('href'))}));
+$$('[data-im]').forEach(e=>e.style.background=`url(${IM[e.dataset.im]}) center/cover`);
+const mq=$('#mq');mq.innerHTML+=mq.innerHTML;
+const ar=$('#ar'),cap=$('figcaption',ar),sl2=IM.slice(0,5).map((s,i)=>{const m=new Image();m.src=s;m.alt='Haldi ceremony décor, setup '+(i+1);ar.insertBefore(m,cap);return m});let ai=0;sl2[0].className='on';
+if(!rm)setInterval(()=>{sl2[ai].className='';ai=(ai+1)%sl2.length;sl2[ai].className='on'},4800);
+const hp=()=>$('#pre').classList.add('gone');addEventListener('load',()=>setTimeout(hp,1300));setTimeout(hp,3500);
+/* drawer */
+const bg=$('#bg'),dr=$('#dr');function drawer(o){dr.classList.toggle('open',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Close menu':'Open menu');document.body.style.overflow=o?'hidden':''}
+bg.onclick=()=>drawer(!dr.classList.contains('open'));
+/* hero light show (stand-in for event video) */
+const cv=$('#fx'),cx=cv.getContext('2d');let W,H,P=[];const COL=['212,175,55','255,90,95','248,247,244'];
+function rs(){const d=Math.min(devicePixelRatio||1,2);W=cv.width=cv.offsetWidth*d;H=cv.height=cv.offsetHeight*d;P=Array.from({length:W<900?36:70},(_,i)=>({x:Math.random()*W,y:Math.random()*H,r:(Math.random()*36+6)*d,v:(Math.random()*.4+.12)*d,o:Math.random()*9,c:COL[i%3],a:Math.random()*.2+.05}))}
+function draw(){cx.clearRect(0,0,W,H);for(const p of P){p.y-=p.v;p.x+=Math.sin(p.y/160+p.o)*.4;if(p.y<-p.r){p.y=H+p.r;p.x=Math.random()*W}const g=cx.createRadialGradient(p.x,p.y,0,p.x,p.y,p.r);g.addColorStop(0,`rgba(${p.c},${p.a})`);g.addColorStop(1,`rgba(${p.c},0)`);cx.fillStyle=g;cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fill()}if(!rm)requestAnimationFrame(draw)}
+rs();draw();addEventListener('resize',()=>{rs();if(rm)draw()});
+/* portfolio */
+const PJ=[
+{t:'Golden Script Haldi',tag:'Haldi',g:'Haldi ceremony',th:'Yellow drapes, marigold strands, carved gold uruli',im:2,b:'A sunlit courtyard turned into one golden room: layered yellow drapes, a script “Haldi” sign, jasmine tassels and a hand-carved uruli at the centre.'},
+{t:'Sunflower & Palm Arch',tag:'Haldi',g:'Haldi ceremony',th:'Sunflowers, banana-leaf mural, yellow canopy',im:1,b:'A sunflower and palm arch frames a painted banana-leaf backdrop, with brass cranes, gold stands and a petal-ringed uruli on fresh green turf.'},
+{t:'Marigold Sun Ring',tag:'Haldi',g:'Haldi ceremony',th:'A marigold ring on emerald green',im:3,b:'A ring of marigolds holds a curtain of strands against deep green, with tuberose urns, yellow plinths and a brass uruli for the ritual.'},
+{t:'Banana Leaf Ganesha',tag:'Haldi',g:'Ritual setup',th:'Banana-leaf wall, rose-petal Ganesha',im:0,b:'A wall of banana leaves draped in marigold, with a Ganesha outlined in red petals, jasmine drops and a lotus-shaped gold uruli on a petal floor.'},
+{t:'Pink & Gold Triangles',tag:'Haldi',g:'Haldi ceremony',th:'Bamboo A-frames, pink and yellow strands',im:4,b:'Four bamboo A-frames hung with pink and yellow strands stand in a garden, with two lotus uruli on a sunflower-printed floor.'},
+{t:'Naming Ceremony in Jasmine',tag:'Baby ceremony',g:'Naming ceremony',th:'Jasmine curtains, neon sign, silver cradle',im:7,b:'Floor-to-ceiling jasmine strands lit in warm gold, a floral ring holding a neon “Naming Ceremony” sign, and an antique-style silver cradle at the centre.'},
+{t:'Cradle Ceremony in Banana Leaf',tag:'Baby ceremony',g:'Cradle ceremony',th:'Banana-leaf wall, marigold swags, gold cradle',im:9,b:'A banana-leaf wall hung with marigold swags and jasmine drops, a carved gold-finish cradle wrapped in garlands, and brass lamps and pots on both sides.'},
+{t:'Silver Swing & Rose Garden',tag:'Baby ceremony',g:'Cradle ceremony',th:'Carved silver swing, rose columns, white drapes',im:6,b:'A carved silver swing flanked by pink and white rose columns, with jasmine and marigold strands on white drapes and brass lamps on a raised stage.'},
+{t:'Peacock Feather Naming',tag:'Baby ceremony',g:'Naming ceremony',th:'Peacock feathers, Radha-Krishna frame, jasmine table',im:8,b:'A white backdrop scattered with peacock feathers around a framed Radha-Krishna, a jasmine-draped table, garlanded entry arches and a rack to display the baby’s outfits.'},
+{t:'Floral Canopy Cradle',tag:'Baby ceremony',g:'Cradle ceremony',th:'Mixed-rose canopy, garlanded wooden cradle',im:5,b:'A hanging canopy of mixed roses above a wooden cradle swing wrapped in maroon and jasmine garlands, with banana plants and tall brass lamps.'},
+{t:'Rose Heart Rooftop',tag:'Birthday',g:'Private soirée',th:'Red-rose heart arch, neon sign, candlelit aisle',im:13,b:'A heart of red roses frames a neon “Happy Birthday” sign on a rooftop terrace, with a red-carpet aisle lined with candles and two gold stands at the centre.'},
+{t:'Crimson Curtains & Fairy Lights',tag:'Birthday',g:'Private soirée',th:'Red drapes, balloon arch, photo-string wall',im:11,b:'Red velvet drapes glowing with fairy lights open onto a red, gold and white balloon arch, a wall of strung photographs, lanterns and a red carpet.'},
+{t:'Moonlit Garden Drape',tag:'Birthday',g:'Private soirée',th:'Swagged white drape, floral corners, neon sign',im:10,b:'An evening garden setup: a swagged white drape strung with fairy lights, floral clusters in both corners, gold plinths with flowers and a neon sign.'},
+{t:'Black & White Bow Soirée',tag:'Birthday',g:'Private soirée',th:'Monochrome balloon arch with satin bows',im:12,b:'A black and white balloon arch with bow accents, a script banner, a fairy-light curtain and a draped cake table.'},
+{t:'Rooftop Blossom Night',tag:'Birthday',g:'Private soirée',th:'Blossom tree, rose-gold balloon arch, marquee name',im:14,b:'A rooftop canopy of fairy-light curtains with a blossom tree, a rose-gold and coral balloon arch, gold plinths and lit marquee letters spelling the guest of honour’s name.'},
+{t:'Sindoor & Saffron',tag:'Wedding',g:'450 guests',th:'Three-day Telugu and Marwari celebration',c:'radial-gradient(circle at 70% 20%,#ff5a5fcc,transparent 45%),radial-gradient(circle at 20% 80%,#d4af37bb,transparent 50%),#22100f',b:'Three ceremonies, two families and one schedule. Our team ran a shared run-sheet in two languages.'},
+{t:'Aurora Product Launch',tag:'Corporate',g:'600 guests',th:'Immersive light tunnel and live reveal',c:'radial-gradient(circle at 80% 20%,#4f7cffaa,transparent 45%),radial-gradient(circle at 15% 90%,#9b5cff66,transparent 45%),#0a1020',b:'A 40-metre LED tunnel led guests to the reveal. Load-in took 36 hours, and doors opened on the minute.'},
+{t:'Obsidian Awards Night',tag:'Stage production',g:'900 guests',th:'Spotlight beams and kinetic stage',c:'conic-gradient(from 200deg at 50% 0%,transparent,#d4af37aa 8%,transparent 16%,#ff5a5faa 26%,transparent 36%),#0b0b12',b:'A moving stage deck and 120 lighting cues, rehearsed twice end to end before the first guest arrived.'}];
+PJ.forEach(p=>{if(p.im!=null)p.c=`url(${IM[p.im]}) center/cover`});
+const tk=$('#tk');tk.innerHTML=PJ.map((p,i)=>`<article class="pc" data-r><div class="pi sk" data-view="1" data-i="${i}" tabindex="0" role="button" aria-label="View ${p.t}"><span class="tag">${p.tag}</span><div class="par" style="background:${p.c}"></div></div><h3>${p.t}</h3><p>${p.g} · ${p.th}</p></article>`).join('');
+const md=$('#md');let lastF;
+function openM(i){const p=PJ[i];lastF=document.activeElement;$('#mt').textContent=p.t;$('#mm').innerHTML=[p.tag,p.g,p.th].map(x=>`<span>${x}</span>`).join('');$('#mg').innerHTML=(p.im!=null?(g=>[p.im,g+(p.im-g+1)%5,g+(p.im-g+2)%5])((p.im/5|0)*5).map(k=>`<div style="background:url(${IM[k]}) center/cover"></div>`):[0,50,-40].map(x=>`<div style="background:${p.c};filter:hue-rotate(${x}deg)"></div>`)).join('');$('#mp').textContent=p.b;md.classList.add('open');lenis&&lenis.stop();document.body.style.overflow='hidden';$('#mx').focus()}
+function closeM(){if(!md.classList.contains('open'))return;md.classList.remove('open');lenis&&lenis.start();document.body.style.overflow='';lastF&&lastF.focus()}
+$('#hs').innerHTML=[1,2,3,4].map(i=>`<div class="ht2" data-view="1" data-i="${i}" tabindex="0" role="button" aria-label="View ${PJ[i].t}"><div class="par" style="background:${PJ[i].c}"></div></div>`).join('');
+$('#bs').innerHTML=[6,7,8,9].map(i=>`<div class="ht2" data-view="1" data-i="${i}" tabindex="0" role="button" aria-label="View ${PJ[i].t}"><div class="par" style="background:${PJ[i].c}"></div></div>`).join('');
+$('#ds').innerHTML=[11,12,13,14].map(i=>`<div class="ht2" data-view="1" data-i="${i}" tabindex="0" role="button" aria-label="View ${PJ[i].t}"><div class="par" style="background:${PJ[i].c}"></div></div>`).join('');
+$$('[data-i]').forEach(el=>{const f=()=>{if(!moved)openM(+el.dataset.i)};el.onclick=f;el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openM(+el.dataset.i)}}});
+$('#mx').onclick=closeM;md.onclick=e=>{if(e.target===md)closeM()};addEventListener('keydown',e=>{if(e.key==='Escape'){closeM();drawer(false)}});
+const stp=n=>tk.scrollBy({left:n*(tk.firstElementChild.offsetWidth+22),behavior:'smooth'});$('#pl').onclick=()=>stp(-1);$('#pr').onclick=()=>stp(1);
+let dn=0,sx=0,sl=0,moved=false;
+tk.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;dn=1;moved=false;sx=e.clientX;sl=tk.scrollLeft});
+addEventListener('pointermove',e=>{if(!dn)return;const d=e.clientX-sx;if(Math.abs(d)>5){moved=true;tk.classList.add('drag')}tk.scrollLeft=sl-d});
+addEventListener('pointerup',()=>{if(!dn)return;dn=0;tk.classList.remove('drag');setTimeout(()=>moved=false,0)});
+/* testimonials */
+const ts=$('#ts');let ti=0;const tn=d=>{ti=(ti+d+3)%3;ts.scrollTo({left:ti*ts.clientWidth,behavior:'smooth'})};$('#tl').onclick=()=>tn(-1);$('#tr').onclick=()=>tn(1);
+ts.addEventListener('scroll',()=>ti=Math.round(ts.scrollLeft/ts.clientWidth));
+if(!rm)setInterval(()=>{if(!ts.matches(':hover')&&!ts.contains(document.activeElement))tn(1)},7000);
+/* quote form */
+let st=0;const S=$$('[data-s]'),A={};
+const er=m=>{$('#er').textContent=m};
+function show(){S.forEach((f,i)=>f.hidden=i!==st);$('#pb').style.width=(st+1)*25+'%';$('#bk').hidden=!st;$('#nx').hidden=st===3;$('#sb').hidden=st!==3;er('')}
+function pick(g,v){const b=$$('button',g).find(x=>x.dataset.v===v);if(!b)return;$$('button',g).forEach(x=>x.setAttribute('aria-pressed',x===b));A[g.dataset.k]=v}
+$$('.chips').forEach(g=>$$('button',g).forEach(b=>b.onclick=()=>{pick(g,b.dataset.v);er('')}));
+$('#gc').oninput=e=>{$('#go').textContent=e.target.value};
+$('#dt').min=new Date().toISOString().slice(0,10);
+$('#nx').onclick=()=>{if(st===0&&!A.type)return er('Choose an event type to continue.');if(st===2&&!$('#dt').value)return er('Pick a target date. A rough one is fine.');st++;show()};
+$('#bk').onclick=()=>{st--;show()};
+$('#sb').onclick=()=>{const em=$('#em').value.trim(),nm=$('#nm').value.trim();if(!A.budget)return er('Choose a budget tier, or “Not sure yet”.');if(!nm)return er('Enter your name so we know who to reply to.');if(!/^\S+@\S+\.\S+$/.test(em))return er('Enter a valid email, like name@example.com.');
+$('#qf').innerHTML=`<legend style="font:500 1.9rem var(--sf);margin-bottom:12px">Thank you, ${nm.replace(/[<>&]/g,'')}.</legend><p>Your request for a ${A.type.toLowerCase()} event (${$('#gc').value} guests, ${$('#dt').value}, ${A.budget} tier) is captured. We’ll write to ${em.replace(/[<>&]/g,'')} within two working days.${A.look&&A.lt===A.type?' Look you liked: '+A.look+'.':''}</p>`};
+$$('.bc').forEach(b=>b.onclick=e=>{if(b.dataset.al)return openAl(b.dataset.al,e);pick($('[data-k=type]'),b.dataset.type);go('#quote')});
+$('#hq').onclick=()=>{pick($('[data-k=type]'),'Haldi');go('#quote')};$('#bq').onclick=()=>{pick($('[data-k=type]'),'Baby ceremony');go('#quote')};$('#dq').onclick=()=>{pick($('[data-k=type]'),'Birthday');go('#quote')};show();
+const LK=[
+{n:'Violet Bloom',c:['#6b2a86','#e8a0c0','#f3ead8'],ac:'#9b4dca',im:15,d:'Plum drapes, a cascading wisteria and rose canopy, and winged light panels glowing behind a cream sofa.',h:[[50,46,'Winged light panels'],[50,16,'Wisteria and rose canopy'],[51,66,'Cream lounge sofa'],[12,60,'Gold candle stands']]},
+{n:'Golden Hour',c:['#d4af37','#f5e6c8','#b88a5a'],ac:'#e0a63a',im:16,d:'Warm fairy-light curtains, a gold ring arch with hanging bulbs, and ivory roses around a tufted gold sofa.',h:[[18,40,'Fairy-light curtain'],[64,28,'Floral ring arch with hanging bulbs'],[50,66,'Tufted gold sofa'],[84,70,'Pillar candles and florals']]},
+{n:'Jasmine & Krishna',c:['#f4f1e6','#e0b04a','#2d8a6e'],ac:'#5fae7a',im:17,d:'A custom illustrated backdrop of the ring exchange, framed by jasmine, marigold and brass lotus lamps. This one reads “Pranavam”.',h:[[50,40,'Custom illustrated backdrop'],[32,22,'Jasmine and marigold strands'],[12,76,'Brass lotus lamps']]},
+{n:'Blush Rose',c:['#e8909a','#f7c9c9','#d4af37'],ac:'#ee8a9a',im:18,d:'A rose arch in pinks and creams over a blush velvet sofa, lit through a pink light curtain with candles.',h:[[70,40,'Rose arch'],[50,68,'Blush velvet sofa'],[8,80,'Gold urns with roses']]},
+{n:'Garden Neon',c:['#2f5a2a','#ffd27a','#ff9aa8'],ac:'#e0b040',im:19,d:'A boxwood wall, gold ring arch and a warm neon “Engagement” sign, with lanterns and candle pillars on either side.',h:[[53,47,'Neon Engagement sign'],[62,20,'Gold ring arch with bulbs'],[28,45,'Cascading rose garland'],[16,86,'Lanterns and candles']]}];
+const lk=$('#lk'),stg=$('#stg'),sls=$('#sls'),hots=$('#hots'),inf=$('#inf'),egl=$('#eg');let cur=-1;
+LK.forEach((l,i)=>{const b=document.createElement('button');b.className='lb';b.setAttribute('role','tab');b.innerHTML=`<b>${l.n}</b><i>${l.c.map(c=>`<span style="background:${c}"></span>`).join('')}</i>`;b.onclick=()=>look(i);lk.appendChild(b);const s=document.createElement('div');s.className='sl';s.style.backgroundImage=`url(${IM[l.im]})`;s.setAttribute('role','img');s.setAttribute('aria-label',l.n+' engagement stage');sls.appendChild(s)});
+function look(i,first){if(i===cur)return;const l=LK[i];cur=i;const ap=()=>{$$('.sl',sls).forEach((s,k)=>s.classList.toggle('on',k===i));$$('.lb',lk).forEach((b,k)=>b.setAttribute('aria-selected',k===i));hots.innerHTML=l.h.map(x=>`<button class="hot" style="left:${x[0]}%;top:${x[1]}%" aria-label="${x[2]}"><span>${x[2]}</span></button>`).join('');inf.innerHTML=`<h3>${l.n}</h3><p>${l.d}</p>`;egl.style.backgroundColor=l.ac;A.look=l.n;A.lt='Engagement'};
+if(first||rm){ap();return}stg.classList.remove('sw');void stg.offsetWidth;stg.classList.add('sw');setTimeout(ap,420)}
+hots.onclick=e=>{const b=e.target.closest('.hot');if(!b)return;$$('.hot',hots).forEach(x=>x!==b&&x.classList.remove('o'));b.classList.toggle('o')};
+$('#dm').oninput=e=>stg.style.setProperty('--br',e.target.value/100);
+$('#eq').onclick=()=>{pick($('[data-k=type]'),'Engagement');go('#quote')};look(0,true);
+const HS=[[20,'Floral Ring on a Green Wall','A circular ring of mixed roses on a lit green wall, with hanging bulbs, tall glowing urns and bouquets along the white-draped stage.'],[21,'Gerbera Arch Throne','A red and white gerbera arch over a carved wooden throne, with hanging gold rings holding lamps and flowers, ivy curtains and white pillar urns.'],[22,'Banana-Leaf Marigold Throne','A banana-leaf wall with looping marigold swags, a carved throne in gold velvet, brass lamps and a full pooja spread of sweets, fruit and brass pots.'],[23,'Garland Curtain & Offerings','Garland curtains in pink, purple and white behind a white and gold throne, with brass lamps, flowers and plates of fruit and sweets on a red carpet.'],[24,'Lotus Girl Illustration','A custom illustrated backdrop of a girl in a pink half saree among lotuses and banana leaves, framed by jasmine strands, brass lamps and seasonal flowers.']];
+$('#hss').innerHTML=[0,1,2,3].map(i=>`<div class="ht2" data-view="1" data-al="halfsaree" data-ix="${i}" tabindex="0" role="button" aria-label="Open album: ${HS[i][1]}"><div class="par" style="background:url(${IM[HS[i][0]]}) center/cover"></div></div>`).join('');
+const AIDS=['haldi','engagement','baby','birthday','halfsaree'];
+const AL={
+haldi:{n:'Haldi',tg:'The golden morning',ty:'Haldi',ac:'#f2b705',bg:'#1a1203',mo:'petal',co:['#f2b705','#ff9f1c','#ffd166'],nd:['Backdrop & drapes','Uruli & ritual setup','Garlands & florals','Seating & canopy','Turmeric props & baskets','Photo corner'],it:PJ.slice(0,5).map(p=>[p.im,p.t,p.b])},
+engagement:{n:'Engagement',tg:'Staged like a premiere',ty:'Engagement',ac:'#e8a0a8',bg:'#140b10',mo:'spark',co:['#ffd27a','#e8a0a8','#ffffff'],nd:['Stage & backdrop','Neon or name sign','Sofa & seating','Fairy lights & candles','Ring ceremony table','Entry arch & aisle'],it:LK.map(l=>[l.im,l.n,l.d])},
+baby:{n:'Baby Ceremonies',tg:'Softly lit beginnings',ty:'Baby ceremony',ac:'#cfe3e8',bg:'#0b1216',mo:'bloom',co:['#ffffff','#fff3c4','#cfe3e8'],nd:['Cradle or swing','Backdrop','Name sign','Floral entrance','Return gifts table','Elders’ seating'],it:PJ.slice(5,10).map(p=>[p.im,p.t,p.b])},
+birthday:{n:'Birthdays',tg:'Lit up, your way',ty:'Birthday',ac:'#ff5a5f',bg:'#150a0d',mo:'confetti',co:['#ff5a5f','#ffd166','#ffffff','#9b5cff'],nd:['Backdrop & drape','Balloon arch','Neon sign or banner','Cake table','Lights & candles','Photo wall'],it:PJ.slice(10,15).map(p=>[p.im,p.t,p.b])},
+halfsaree:{n:'Half Saree',tg:'Rich, traditional, unforgettable',ty:'Half saree',ac:'#ff7eb6',bg:'#160912',mo:'petal',co:['#ff7eb6','#ffd166','#fff0f5'],nd:['Stage & throne chair','Banana-leaf backdrop','Pooja corner & lamps','Fruit & sweets display','Garlands & florals','Custom illustrated backdrop'],it:HS}};
+$$('.bc[data-al]').forEach(b=>b.insertAdjacentHTML('beforeend','<em class="vw">View album</em>'));
+const al=$('#al'),fxc=$('#alf'),fcx=fxc.getContext('2d'),s3=$('#s3');let cA=null,ci=0,pl=0,lastAF,fxRun=0,fxP=[],fxM='petal',fxC=[],fw=0,fh=0;
+$('#ad').min=new Date().toISOString().slice(0,10);if(rm)$('#alpl').hidden=true;
+function fxNew(r){return{x:Math.random()*fw,y:r?Math.random()*fh:(fxM==='bloom'?fh+20:-20),s:Math.random()*10+5,v:Math.random()*.9+.35,a:Math.random()*6,w:Math.random()*.03+.01,c:fxC[Math.random()*fxC.length|0]}}
+function fxLoop(){if(!fxRun)return;fcx.clearRect(0,0,fw,fh);for(const p of fxP){p.y+=fxM==='bloom'?-p.v*.6:p.v*(fxM==='spark'?.35:1);p.x+=Math.sin(p.a)*.6;p.a+=p.w*2;if(p.y>fh+30||p.y<-30)Object.assign(p,fxNew(false));fcx.save();fcx.translate(p.x,p.y);fcx.rotate(p.a);fcx.fillStyle=p.c;fcx.globalAlpha=fxM==='spark'?.3+.7*Math.abs(Math.sin(p.a*2)):.75;
+if(fxM==='petal'){fcx.beginPath();fcx.ellipse(0,0,p.s,p.s*.45,0,0,7);fcx.fill()}else if(fxM==='confetti'){fcx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2)}else if(fxM==='spark'){fcx.shadowBlur=14;fcx.shadowColor=p.c;fcx.beginPath();fcx.arc(0,0,p.s*.25,0,7);fcx.fill()}else{fcx.globalAlpha=.3;fcx.beginPath();fcx.arc(0,0,p.s*.9,0,7);fcx.fill()}
+fcx.restore()}requestAnimationFrame(fxLoop)}
+function fxSet(m,co){fxc.width=fw=innerWidth;fxc.height=fh=innerHeight;fxM=m;fxC=co;fxP=Array.from({length:m==='spark'?70:40},()=>fxNew(true))}
+addEventListener('resize',()=>{if(fxRun){fxc.width=fw=innerWidth;fxc.height=fh=innerHeight}});
+function wa(){const a=AL[cA],x=a.it[ci],n=$$('#nds [aria-pressed=true]').map(b=>b.textContent),v=s=>$(s).value.trim();$('#alw').href='https://wa.me/919110384319?text='+encodeURIComponent(`Hello Aadyog Collective! I'd like to plan a ${a.ty.toLowerCase()} event.\nLook I liked: ${x[1]}.`+(n.length?`\nNeeds: ${n.join(', ')}.`:'')+(v('#ag')?`\nGuests: ${v('#ag')}.`:'')+(v('#ad')?`\nDate: ${v('#ad')}.`:'')+(v('#an')?`\nName: ${v('#an')}.`:''))}
+['#ag','#ad','#an'].forEach(s=>$(s).oninput=wa);
+function rp(){const g=$('#pg');g.classList.remove('run');void g.offsetWidth;if(pl)g.classList.add('run')}
+function show2(i,first){const a=AL[cA];ci=(i+a.it.length)%a.it.length;const x=a.it[ci];$$('.s2').forEach((s,k)=>s.classList.toggle('on',k===ci));$$('.th').forEach((b,k)=>{b.classList.toggle('on',k===ci);if(k===ci&&!first)b.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'})});$('#ali2').innerHTML=`<h3 class="fi">${x[1]}</h3><p class="fi">${x[2]}</p>`;$('#alct').textContent=(ci+1)+' / '+a.it.length;wa();rp()}
+function openAl(id,ev,ix){const a=AL[id];if(!a)return;const was=al.classList.contains('open');al.style.setProperty('--cx',(ev&&ev.clientX!=null?ev.clientX:innerWidth/2)+'px');al.style.setProperty('--cy',(ev&&ev.clientY!=null?ev.clientY:innerHeight/2)+'px');al.style.setProperty('--ac',a.ac);al.style.setProperty('--a1',a.ac+'47');al.style.setProperty('--a2',a.ac+'2e');al.style.setProperty('--bgc',a.bg);
+if(!was)lastAF=document.activeElement;cA=id;pl=0;$('#alpl').textContent='▶';$('#altg').textContent=a.tg;$('#aln').innerHTML=[...a.n].map((c,i)=>`<span class="ch" style="--i:${i}">${c===' '?'&nbsp;':c}</span>`).join('');
+$('#s2s').innerHTML=a.it.map(x=>`<div class="s2"><i style="background-image:url(${IM[x[0]]})"></i></div>`).join('');
+$('#fs').innerHTML=a.it.map((x,i)=>`<button class="th" aria-label="Photo ${i+1}: ${x[1]}" style="background-image:url(${IM[x[0]]})"></button>`).join('');$$('.th').forEach((b,i)=>b.onclick=()=>show2(i));
+$('#nds').innerHTML=a.nd.map(n=>`<button type="button" aria-pressed="false">${n}</button>`).join('');$$('#nds button').forEach(b=>b.onclick=()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');wa()});
+$('#mo').innerHTML=AIDS.filter(k=>k!==id).map(k=>`<button class="chp" data-k2="${k}">${AL[k].n}</button>`).join('');$$('#mo button').forEach(b=>b.onclick=e=>openAl(b.dataset.k2,e));
+show2(ix||0,true);if(was){const q=$('#ali');q.classList.remove('fi');void q.offsetWidth;q.classList.add('fi');q.scrollTop=0}
+if(!rm){fxSet(a.mo,a.co);if(!fxRun){fxRun=1;fxLoop()}}
+lenis&&lenis.stop();document.body.style.overflow='hidden';requestAnimationFrame(()=>al.classList.add('open'));if(!was)setTimeout(()=>$('#alx').focus(),900);
+if(location.hash!=='#album-'+id){try{location.hash='album-'+id}catch(e){}}}
+function closeAl(nh){if(!al.classList.contains('open'))return;al.classList.remove('open');pl=0;$('#alpl').textContent='▶';rp();setTimeout(()=>{if(!al.classList.contains('open'))fxRun=0},1000);lenis&&lenis.start();document.body.style.overflow='';lastAF&&lastAF.focus&&lastAF.focus();if(!nh&&/^#album-/.test(location.hash)){try{location.hash=''}catch(e){}}}
+$('#alx').onclick=()=>closeAl();$('#alb').onclick=()=>show2(ci-1);$('#alnx').onclick=()=>show2(ci+1);$('#pg').onanimationend=()=>show2(ci+1);
+$('#alpl').onclick=()=>{pl=!pl;$('#alpl').textContent=pl?'❚❚':'▶';$('#alpl').setAttribute('aria-label',pl?'Pause slideshow':'Play slideshow');rp()};
+addEventListener('keydown',e=>{if(!al.classList.contains('open'))return;if(e.key==='Escape')closeAl();else if(e.key==='ArrowRight')show2(ci+1);else if(e.key==='ArrowLeft')show2(ci-1);else if(e.key===' '&&e.target===document.body){e.preventDefault();$('#alpl').click()}});
+s3.addEventListener('pointermove',e=>{if(e.pointerType==='touch'||rm)return;const r=s3.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;s3.style.setProperty('--ry',(px-.5)*6+'deg');s3.style.setProperty('--rx',(.5-py)*4+'deg');s3.style.setProperty('--gx',px*100+'%');s3.style.setProperty('--gy',py*100+'%')});
+s3.addEventListener('pointerleave',()=>{s3.style.setProperty('--rx','0deg');s3.style.setProperty('--ry','0deg')});
+let sx0=null;s3.addEventListener('pointerdown',e=>{sx0=e.clientX});s3.addEventListener('pointerup',e=>{if(sx0!=null&&Math.abs(e.clientX-sx0)>50)show2(ci+(e.clientX<sx0?1:-1));sx0=null});
+$('#alf2').onclick=()=>{const a=AL[cA],ty=a.ty,g=+$('#ag').value,d=$('#ad').value;A.look=a.it[ci][1];A.lt=ty;if(g){$('#gc').value=Math.min(1000,Math.max(20,Math.round(g/10)*10));$('#go').textContent=$('#gc').value}if(d)$('#dt').value=d;closeAl();setTimeout(()=>{pick($('[data-k=type]'),ty);go('#quote')},350)};
+$$('[data-al]:not(.bc)').forEach(el=>{const f=e=>openAl(el.dataset.al,e,+el.dataset.ix||0);el.onclick=f;if(el.tagName!=='BUTTON')el.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();f({})}}});
+$('#hsq').onclick=()=>{pick($('[data-k=type]'),'Half saree');go('#quote')};
+const hr=()=>{const m=/^#album-(\w+)$/.exec(location.hash);if(m&&AL[m[1]]){if(cA!==m[1]||!al.classList.contains('open'))openAl(m[1])}else closeAl(true)};
+addEventListener('hashchange',hr);hr();
+/* cursor, magnetic */
+const cu=$('.cur');if(fine){addEventListener('mousemove',e=>{cu.style.opacity=1;cu.style.transform=`translate(${e.clientX}px,${e.clientY}px)`});document.addEventListener('mouseover',e=>cu.classList.toggle('v',!!e.target.closest('[data-view]')));
+$$('.mag').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')})}
+/* reveal, scroll effects */
+const cnt=new Map();$$('[data-r]').forEach(el=>{const n=cnt.get(el.parentElement)||0;el.style.setProperty('--d',Math.min(n*.12,.6)+'s');cnt.set(el.parentElement,n+1)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(()=>t.removeAttribute('data-r'),1800)}}),{threshold:.15});$$('[data-r]').forEach(el=>io.observe(el));
+const nv=$('#nv'),SS=$$('.st'),par=$$('.par');
+function sc(){nv.classList.toggle('sc',scrollY>40);const r=$('#stp').getBoundingClientRect(),h=innerHeight,p=Math.min(1,Math.max(0,(h*.6-r.top)/r.height));$('#ln').style.height=p*100+'%';SS.forEach(s=>s.classList.toggle('on',s.getBoundingClientRect().top<h*.62));
+if(!rm)par.forEach(el=>{const b=el.parentElement.getBoundingClientRect();el.style.transform=`translateY(${(b.top+b.height/2-h/2)/h*-40}px)`})}
+addEventListener('scroll',sc,{passive:true});addEventListener('resize',sc);sc();
+addEventListener('load',()=>setTimeout(()=>$$('.sk').forEach(e=>e.classList.remove('sk')),700));
+</script>
+</body>
+</html>
